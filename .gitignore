@@ -1,0 +1,10 @@
+@(
+".env"
+"__pycache__/"
+".venv/"
+"*.log"
+) | Set-Content -Path .gitignore -Encoding utf8
+
+git add .gitignore
+git commit -m "Add .gitignore for environment, cache, venv, and log files"
+git push -u origin main
