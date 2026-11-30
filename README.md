@@ -1,1 +1,1 @@
-﻿Week 1 Training - Overview from branch-a
+﻿Week 1 Training - Resolved overview and summary
